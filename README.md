@@ -33,6 +33,14 @@ Setup and development environment configuration.
 - [ ] Add project rules
 - [ ] Build the frontend project
 
+## Development Workflow
+
+1. Clone the repository and open it in VS Code.
+2. Create or update HTML, CSS, and JavaScript files for each feature.
+3. Preview changes locally by opening the HTML file in a browser.
+4. Commit changes with [Conventional Commits](https://www.conventionalcommits.org/) (for example, `feat: add navigation menu`).
+5. Push to GitHub to keep the project history up to date.
+
 ## License
 
 This project is licensed under the MIT License.
