@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings | FlyRank Capstone</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <h1>Account Settings</h1>
+      <p>Update your profile and preferences.</p>
+    </header>
+
+    <form id="settings-form" class="settings-form" novalidate>
+      <fieldset class="form-section">
+        <legend>Profile</legend>
+
+        <div class="form-field">
+          <label for="display-name">Display name</label>
+          <input
+            type="text"
+            id="display-name"
+            name="displayName"
+            autocomplete="name"
+            required
+            minlength="2"
+            maxlength="50"
+          >
+          <p class="field-error" id="display-name-error" role="alert"></p>
+        </div>
+
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            autocomplete="email"
+            required
+          >
+          <p class="field-error" id="email-error" role="alert"></p>
+        </div>
+
+        <div class="form-field">
+          <label for="username">Username</label>
+          <input
+            type="text"
+            id="username"
+            name="username"
+            autocomplete="username"
+            required
+            minlength="3"
+            maxlength="20"
+            pattern="^[a-zA-Z0-9_]+$"
+          >
+          <p class="field-hint">3–20 characters. Letters, numbers, and underscores only.</p>
+          <p class="field-error" id="username-error" role="alert"></p>
+        </div>
+
+        <div class="form-field">
+          <label for="bio">Bio</label>
+          <textarea
+            id="bio"
+            name="bio"
+            rows="4"
+            maxlength="200"
+            placeholder="Tell us a little about yourself."
+          ></textarea>
+          <p class="field-hint"><span id="bio-count">0</span> / 200 characters</p>
+          <p class="field-error" id="bio-error" role="alert"></p>
+        </div>
+      </fieldset>
+
+      <fieldset class="form-section">
+        <legend>Preferences</legend>
+
+        <div class="form-field">
+          <label for="theme">Theme</label>
+          <select id="theme" name="theme" required>
+            <option value="">Select a theme</option>
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+            <option value="system">System default</option>
+          </select>
+          <p class="field-error" id="theme-error" role="alert"></p>
+        </div>
+
+        <div class="form-field form-field--checkbox">
+          <input type="checkbox" id="notifications" name="notifications">
+          <label for="notifications">Send email notifications</label>
+        </div>
+      </fieldset>
+
+      <div class="form-actions">
+        <button type="submit" class="btn btn-primary">Save settings</button>
+        <button type="reset" class="btn btn-secondary">Reset</button>
+      </div>
+
+      <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <script src="js/settings-form.js"></script>
+</body>
+</html>
