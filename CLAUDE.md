@@ -43,3 +43,7 @@ Examples:
 - Explain important changes briefly.
 - Review generated code before finishing.
 - Do not create Git commits unless explicitly requested.
+## Lessons Learned from Prompt Comparison
+- Define the exact files the AI may create or modify before implementation starts.
+- Include validation rules, accessibility requirements, and expected behavior in the prompt.
+- Test AI-generated features with empty, invalid, and valid values before committing.
